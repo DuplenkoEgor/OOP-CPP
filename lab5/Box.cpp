@@ -1,3 +1,5 @@
+//Box.cpp
+
 #include "Box.h"
 #include <cmath>
 #include <SFML/Graphics.hpp>
@@ -40,20 +42,10 @@ bool Box::operator!=(const Box &other) {
     return !((*this) == other);
 }
 
-std::ostream& operator<<(std::ostream &out, const Box &b) {
-    int z1 = b.base_z;
-    int z2 = b.base_z + b.height;
-
-    out << "A(" << b.x1 << ", " << b.y1 << ", " << z1 << ")\n";
-    out << "B(" << b.x2 << ", " << b.y1 << ", " << z1 << ")\n";
-    out << "C(" << b.x2 << ", " << b.y2 << ", " << z1 << ")\n";
-    out << "D(" << b.x1 << ", " << b.y2 << ", " << z1 << ")\n";
-
-    out << "A1(" << b.x1 << ", " << b.y1 << ", " << z2 << ")\n";
-    out << "B1(" << b.x2 << ", " << b.y1 << ", " << z2 << ")\n";
-    out << "C1(" << b.x2 << ", " << b.y2 << ", " << z2 << ")\n";
-    out << "D1(" << b.x1 << ", " << b.y2 << ", " << z2 << ")\n";
-
+std::ostream& operator<<(std::ostream &out, const Box &p) {
+    out << static_cast<const Pram&>(p);
+    out << "base_z = " << p.base_z << "\n";
+    out << "height = " << p.height << "\n";
     return out;
 }
 

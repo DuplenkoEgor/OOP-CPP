@@ -1,3 +1,5 @@
+//Box.h
+
 #ifndef Box_h
 #define Box_h
 #include "Pram.h"
@@ -21,7 +23,7 @@ class Box : public Pram {
         Box operator++(int);
         Box& operator--();
         Box operator--(int);
-        void show_pram() override;
+        void show_pram();
         int get_area() const;
         int get_volume() const;
         int sum_edges() const;

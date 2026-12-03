@@ -1,3 +1,5 @@
+//main.cpp
+
 #include <iostream>
 #include "Box.h"
 using namespace std;
@@ -32,8 +34,7 @@ int main() {
     Box big(0, 10, 0, 10, 0, 10);
     cout << "Об'єм big більший за b: " << is_first_volume_is_bigger(big, b) << "\n";
 
-    Pram *p = &b;
-    p->show_pram();
+    b.show_pram();
 
     return 0;
 }
